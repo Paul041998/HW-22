@@ -1,0 +1,1 @@
+(()=>{"use strict";var e=document.querySelector(".box"),t=document.getElementById("animateBtn"),n=document.querySelector(".title");window.addEventListener("load",function(){n.classList.add("active")}),t.addEventListener("click",function(){e.classList.toggle("active")})})();
